@@ -1,4 +1,4 @@
-# Start from the image of the python container
+    # Start from the image of the python container
 FROM astral/uv:python3.14-trixie-slim
  
 # Install Linux programs
@@ -12,3 +12,7 @@ RUN uv pip install --system \
     "psycopg[binary]" \
     sqlalchemy \
     statsmodels
+
+# Install the Python packages of our uv project
+COPY requirements.txt /tmp/requirements.txt
+RUN uv pip install --system -r /tmp/requirements.txt

@@ -1,0 +1,3676 @@
+2026-11-27 10:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 10:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 10:45:09: MSFT, new prices: 0
+2026-11-27 10:45:09: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 11:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 12:00:09: MSFT, new prices: 0
+2026-11-27 12:00:09: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 12:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 13:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 15:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 16:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 20:15:05: MSFT, new prices: 0
+2026-11-27 20:15:05: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 21:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 21:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 22:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-27 22:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 00:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 00:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 01:00:07: MSFT, new prices: 0
+2026-11-28 01:00:07: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 02:15:04: MSFT, new prices: 52
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 02:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 03:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 03:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 03:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 06:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 07:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 09:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 12:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 13:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 14:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 14:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 15:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 16:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 17:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 17:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 17:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 19:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 21:00:06: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 21:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 22:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 23:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-28 23:30:05: MSFT, new prices: 0
+2026-11-28 23:30:05: TSLA, new prices: 52
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 00:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 00:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 00:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 01:00:06: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 01:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 02:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 02:15:04: MSFT, new prices: 0
+2026-11-29 02:15:04: TSLA, new prices: 0
+2026-11-29 02:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 03:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 06:00:03: MSFT, new prices: 0
+2026-11-29 06:00:03: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 06:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 07:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 08:15:03: MSFT, new prices: 0
+2026-11-29 08:15:08: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 09:15:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 10:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 11:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 12:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 12:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 13:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 19:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 19:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 21:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 22:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 23:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-29 23:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 00:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 01:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 02:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 04:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 05:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 05:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 05:45:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 07:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 07:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 07:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 11:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 12:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 14:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 17:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 17:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 18:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 20:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-11-30 22:45:04: MSFT, new prices: 0
+2026-11-30 22:45:05: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 00:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 01:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 02:00:05: MSFT, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 03:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 04:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 04:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 05:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 05:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 06:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 06:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 07:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 07:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 08:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 09:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 09:15:05: MSFT, new prices: 0
+2026-12-01 09:15:05: TSLA, new prices: 64
+2026-12-01 09:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 09:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 10:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 10:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 11:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 12:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 15:45:07: MSFT, new prices: 0
+2026-12-01 15:45:08: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 17:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 17:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 18:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 19:15:03: MSFT, new prices: 0
+2026-12-01 19:15:03: TSLA, new prices: 0
+2026-12-01 19:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 20:00:07: MSFT, new prices: 0
+2026-12-01 20:00:07: TSLA, new prices: 0
+2026-12-01 20:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 20:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 21:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-01 23:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 01:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 01:30:03: MSFT, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 03:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 04:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 04:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 05:00:03: MSFT, new prices: 0
+2026-12-02 05:00:04: TSLA, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 06:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 06:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 06:30:03: MSFT, new prices: 0
+2026-12-02 06:30:04: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 09:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 09:30:08: MSFT, new prices: 0
+2026-12-02 09:30:08: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 10:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 10:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 10:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 11:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 12:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 13:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 13:45:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 14:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 15:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 15:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 16:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 18:15:06: MSFT, new prices: 0
+2026-12-02 18:15:07: TSLA, new prices: 0
+2026-12-02 18:30:08: MSFT, new prices: 0
+2026-12-02 18:30:08: TSLA, new prices: 0
+2026-12-02 18:45:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 19:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 19:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 21:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 21:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-02 22:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 01:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 02:15:03: MSFT, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 02:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 03:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 04:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 06:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 06:30:06: MSFT, new prices: 0
+2026-12-03 06:30:06: TSLA, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 07:30:06: MSFT, new prices: 0
+2026-12-03 07:30:07: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 08:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 08:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 12:15:06: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 13:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 14:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 14:30:18: MSFT, new prices: 0
+2026-12-03 14:30:18: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 15:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 16:00:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 17:45:03: MSFT, new prices: 0
+2026-12-03 17:45:03: TSLA, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 19:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 21:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 21:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 22:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 22:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-03 23:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 01:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 02:00:03: MSFT, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 03:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 04:30:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 05:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 05:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 06:00:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 06:30:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 07:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 07:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 08:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 09:15:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 09:30:07: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 11:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 13:15:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 13:45:04: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 14:15:06: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 15:30:03: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 17:30:06: MSFT, new prices: 0
+2026-12-04 17:30:07: TSLA, new prices: 64
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+2026-12-04 19:00:05: MSFT, new prices: 0
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'
+Traceback (most recent call last):
+  File "/app/api_to_db.py", line 37, in <module>
+    prices = data["Time Series (15min)"]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Time Series (15min)'

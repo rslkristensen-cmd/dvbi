@@ -1,21 +1,26 @@
 services:
   python:
-    image: python:1.0.0
+    image: python:1.1.0
     container_name: python
     stdin_open: true
-    volumes:
+    env_file: # this means when we start a python container, it means i haev a environment container and another set of varibels in another contaner the two beneith
+      - ./.env
+      - ./postgres/.env
+    volumes: 
       - data:/data
+      - ./python/app:/app # first part is where it is located within the docker look in the python folder and in app, lastly we moutning and making it visable in the container User docker compose down and docker compuse up
     networks:
       - dvbi_network
     command: bash
 
   dash:
-    image: dash:1.0.0
+    image: dash:1.1.0
     container_name: dash
     ports:
       - "8050:8050"
     environment:
       HOST: 0.0.0.0
+    env_file: ./postgres/.env
     volumes:
       - ./dash:/app
       - app_data:/app_data

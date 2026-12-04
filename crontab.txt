@@ -1,0 +1,6 @@
+# Our first cron job: runs increment_one.py every minute
+# * * * * * cd /root/dvbi/14-scheduling && /root/.local/bin/uv run increment_one.py >> increment_one.log 2>&1
+# --------> you can see i have put a # on the code above so it does not run <-------
+# Stock prices for the Dash app: every 15 minutes, in the python container
+*/15 * * * * docker exec python python /app/api_to_db.py >> /root/dvbi/16-integration/api_to_db.log 2>&1
+

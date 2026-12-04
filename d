@@ -1,0 +1,12 @@
+user.name=Rune
+user.email=rslkristensen@gmail.com
+init.defaultbranch=main
+pull.rebase=false
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.git@github.com-rslkristensen-cmd/dvbi.git.url=git@github.com:rslkristensen-cmd/dvbi.git
+remote.git@github.com-rslkristensen-cmd/dvbi.git.fetch=+refs/heads/*:refs/remotes/git@github.com-rslkristensen-cmd/dvbi.git/*
+branch.main.remote=git@github.com-rslkristensen-cmd/dvbi.git
+branch.main.merge=refs/heads/main
