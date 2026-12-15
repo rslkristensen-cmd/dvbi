@@ -3,3 +3,6 @@
 
 # Files that Python creates when it runs the code
 __pycache__/
+
+# Logs of the cron jobs
+*.log

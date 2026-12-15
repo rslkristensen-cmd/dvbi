@@ -1,0 +1,48 @@
+{
+    "Name": "practice_net",
+    "Id": "6bb86b2717c1bc949c3794f65e1e5852fef8974cff23e00f926ce852532eff41",
+    "Created": "2026-12-14T10:48:43.314209632Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+        "Driver": "default",
+        "Options": {},
+        "Config": [
+            {
+                "Subnet": "10.0.45.0/24",
+                "IPRange": "10.0.45.128/25",
+                "Gateway": "10.0.45.128"
+            }
+        ]
+    },
+    "Internal": false,
+    "Attachable": true,
+    "Ingress": false,
+    "ConfigFrom": {
+        "Network": ""
+    },
+    "ConfigOnly": false,
+    "Options": {},
+    "Labels": {},
+    "Containers": {
+        "d9133d3e0d162d541fc60e2e39f93660c1ec9e2235afb6d5e0d5ee0fcb37bb05": {
+            "Name": "webshop",
+            "EndpointID": "18d008ddb45e7f4f18e0f4053019890cd99ed56112334d271ca1d77a738568d4",
+            "MacAddress": "1e:9a:8a:0c:a9:0f",
+            "IPv4Address": "10.0.45.129/24",
+            "IPv6Address": ""
+        }
+    },
+    "Status": {
+        "IPAM": {
+            "Subnets": {
+                "10.0.45.0/24": {
+                    "IPsInUse": 4,
+                    "DynamicIPsAvailable": 125
+                }
+            }
+        }
+    }
+}

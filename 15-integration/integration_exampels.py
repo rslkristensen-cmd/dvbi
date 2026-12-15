@@ -19,22 +19,29 @@ engine = create_engine(db_url)
 
 print(pd.read_sql("select current_user, current_database()", engine))
 
-# -----Creating the Postgres table--------
+
+# Insert four departments
 with engine.begin() as conn:
-    conn.execute(text("create schema if not exists intg2"))
     conn.execute(text("""
-        create table if not exists intg2.prices (
-            id serial primary key,
-            timestamp timestamp(0) without time zone,
-            open numeric(30,4),
-            high numeric(30,4),
-            low numeric(30,4),
-            close numeric(30,4),
-            volume numeric(30,4)
-        )
+        insert into intg1.department
+        values (default, 'Computer Science', 'Aarhus C'),
+               (default, 'Economics and Business Economics', 'Aarhus V'),
+               (default, 'Law', 'Aarhus C'),
+               (default, 'Medicine', 'Aarhus C')
     """))
-prices = pd.read_sql("select * from intg2.prices", engine)
-print(prices.head())
+
+df = pd.DataFrame({
+    "department_name": ["Education", "Chemistry"],
+    "department_location": ["Aarhus N", "Aarhus C"],
+})
+# adds the data frame's rows to the table intg1.department, matching the columns by name, without the row numbers.
+df.to_sql(
+    "department",
+    engine,
+    schema="intg1",
+    if_exists="append",
+    index=False,
+)
 
 # ------Excercise--------
 #From Python on the droplet, do the following in your Postgres server (i.e. the Postgres server running in your postgres container):
@@ -47,7 +54,7 @@ print(prices.head())
 # Use pd.read_sql to fetch the students data from Postgres and confirm that your inserts were successful
 
 with engine.begin() as conn:
-    conn.execute(text("create schema if not exists intg2"))
+    conn.execute(text("create schema if not exists intg1"))
     conn.execute(text("""
         create table if not exists intg1.student (
             student_id serial primary key,
@@ -56,19 +63,18 @@ with engine.begin() as conn:
         )
     """))
 
-# -------- ALTERNATIVE WAY TO ADD ---------- # 
+# -------- ALTERNATIVE WAY TO ADD 1: conn.execute ---------- # 
 with engine.begin() as conn:
     conn.execute(text("""
         insert into intg1.student
         values (default, 'Mark', 1),
                (default, 'Emil', 2)
     """))
-# -------- ALTERNATIVE WAY TO ADD ---------- # 
+# -------- ALTERNATIVE WAY TO ADD 2: df.to_sql ---------- # 
 df = pd.DataFrame({
     "student_name": ["Sofia", "Kristina"],
     "department_code": [3, 4],
 })
-
 df.to_sql(
     "student",
     engine,
@@ -83,8 +89,29 @@ df.to_sql("students", engine, schema="intg1", if_exists="append", index=False)
 student = pd.read_sql("select * from intg1.student", engine)
 print(student)
 
+# THE SOLUTION TO THE EXERCISE ABOVE
+with engine.begin() as conn:
+    conn.execute(text("""
+        create table if not exists intg1.students (
+            student_id serial primary key,
+            student_name varchar(255),
+            department_code integer
+        )
+    """))
+    conn.execute(text("""
+        insert into intg1.students
+        values (default, 'Anna Jensen', 1),
+               (default, 'Mads Nielsen', 2)
+    """))
 
+df = pd.DataFrame({
+    "student_name": ["Sofie Hansen", "Emil Larsen"],
+    "department_code": [3, 4],
+})
+df.to_sql("students", engine, schema="intg1", if_exists="append", index=False)
 
+students = pd.read_sql("select * from intg1.students", engine)
+print(students)
 # -----------------------------------------
 
 # ETL with Python
